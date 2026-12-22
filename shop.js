@@ -55,4 +55,4 @@ function about(){show('About Layerform','<p>Layerform explores small, useful obj
 function faq(){show('FAQ','<strong>Can I order yet?</strong><p>This is a store preview. Products and prices are examples.</p><strong>Can the vase hold water?</strong><p>Use dry stems only. Layered prints may leak.</p>')}
 update()
 render()
-function contact(){show('Contact','<p>Contact details will be available when the shop opens.</p>')}
+function contact(){show('Contact','<p>Questions about a product or a custom part? Email us at <a href="mailto:ronnie@lanetechwv.com"><u>ronnie@lanetechwv.com</u></a>.</p>')}
