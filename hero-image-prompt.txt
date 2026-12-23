@@ -1,0 +1,4 @@
+Generated with the built-in image generation tool.
+Reference: catalog-concepts.png
+
+Use case: product-mockup. Create a wide 2.4:1 website hero photograph using the attached catalog image as product identity reference only. One seamless studio scene, NOT a collage. Arrange the same lavender articulated dragon, mint and peach robot, orange blank equipment tags and navy tool organizer with tools together in the RIGHT HALF of the composition, fully visible with breathing room. Left 45% completely empty pale lavender studio background for website headline. Soft lavender-gray seamless tabletop and backdrop, soft natural studio shadows, realistic fine 3D printed layers, polished product photography. Keep reference product designs and colors recognizable. No text, no logos, no borders, no UI. Objects centered vertically within right half, no cropping.

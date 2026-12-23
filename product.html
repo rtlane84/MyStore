@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Layerform is a small studio exploring useful 3D printed objects for your home and desk.">
+<title>Product — Layerform</title>
+<link rel="stylesheet" href="styles.css?v=polish-4">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header shell">
+  <a href="index.html" class="brand" aria-label="Layerform home"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 10 16 3 30 10 16 17Z" fill="currentColor"/><path d="M2 16 16 23 30 16M2 22 16 29 30 22"/></svg>Layerform</a>
+  <div class="header-right"><button aria-label="Search" onclick="searchShop()"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button class="cart-button" onclick="bag()"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7H20L21 21H3ZM9 10V6a3 3 0 0 1 6 0v4"/></svg>Cart <span id="count">0</span></button><button class="menu-toggle" popovertarget="links" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 5H21M3 12H21M3 19H21"/></svg></button></div>
+  <nav id="links" popover onclick="this.hidePopover()"><a href="index.html#shop">The collection</a><a href="index.html#maker">The studio</a><a href="custom.html">Request a custom print</a><button onclick="contact()">Contact</button><button onclick="faq()">FAQ</button></nav>
+</header>
+<main id="main" class="shell"><div id="product-page" class="product-page"><noscript>Enable JavaScript to view product details, or <a href="index.html">return to the collection</a>.</noscript></div></main>
+<footer><div class="footer-top shell"><div><a href="index.html" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 10 16 3 30 10 16 17Z" fill="currentColor"/><path d="M2 16 16 23 30 16M2 22 16 29 30 22"/></svg>Layerform</a><p>Useful things. A little more you.</p></div><div class="footer-links"><a href="index.html#shop">The collection</a><a href="index.html#maker">The studio</a><button onclick="contact()">Get in touch</button><button onclick="faq()">FAQ</button></div></div><div class="footer-bottom shell"><span>© Layerform</span><span>Thoughtful objects, layer by layer.</span><a href="#">Back to top</a></div></footer>
+<dialog aria-labelledby="dialog-title"><div class="row dialog-heading"><h3 id="dialog-title"></h3><button aria-label="Close" onclick="modal.close()">×</button></div><div id="content"></div></dialog>
+<script src="shop.js?v=polish-4"></script>
+</body>
+</html>
